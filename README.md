@@ -1,6 +1,6 @@
 ## UI-UX-Experiment1
-# Name : Srikaran M
-# Reg no :212223040206
+# Name : Rithik v
+# Reg no :212223230171
 ## Aim:
 
 To understand the basic concepts of User Interface (UI) and User Experience (UX), compare their differences using real-world applications, study their relationship in design, and explore different UI/UX design tools.
